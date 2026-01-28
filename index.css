@@ -1,0 +1,113 @@
+:root {
+    --merlot-dark: #561C24;
+    --merlot-med: #6D2932;
+    --taupe: #C7B7A3;
+    --cream: #E8D8C4;
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI';
+    background-color: var(--cream);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: var(--merlot-dark);
+}
+
+.container {
+    background-color: var(--white);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(86, 28, 36, 0.15);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    border: 1px solid var(--taupe);
+}
+
+h1 {
+    color: var(--merlot-dark);
+    margin-bottom: 1.5rem;
+    font-size: 2rem;
+}
+
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 2rem;
+}
+
+input {
+    flex-grow: 1;
+    padding: 12px 15px;
+    font-size: 16px;
+    border: 2px solid var(--taupe);
+    border-radius: 8px;
+    background-color: #fafafa;
+    color: var(--merlot-dark);
+}
+
+input:focus {
+    border-color: var(--merlot-med);
+    background-color: var(--white);
+    box-shadow: 0 0 0 3px rgba(109, 41, 50, 0.1);
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--cream);
+    background-color: var(--merlot-med);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+button:hover {
+    background-color: var(--merlot-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(86, 28, 36, 0.2);
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 10;
+}
+
+li {
+    background: var(--white);
+    padding: 15px;
+    margin-top: 10px;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 6px;
+    margin-bottom: 8px;
+    border-left: 5px solid var(--taupe);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+li:hover {
+    background-color: #fcfcfc;
+    border-left-color: var(--merlot-med);
+    transform: translateX(5px);
+}
+
+.delete-btn {
+    background: var(--merlot-dark);
+    border: none;
+    color: white;
+    padding: 5px 8px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background: var(--merlot-med);
+}
